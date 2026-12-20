@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Elevora",
+    "category": "AI Interview Platform",
+    "description": "An AI-powered interview preparation platform built to help candidates prepare smarter through personalized resume analysis, AI interviews, and career roadmaps.",
+    "technologies": [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "LangChain",
+      "LangGraph",
+      "Firebase",
+      "Redis",
+      "Nginx",
+      "Razorpay",
+      "AWS"
+    ],
+    "features": [
+      "Resume Agent for ATS scoring and improvement suggestions",
+      "AI Resume Builder",
+      "Personalized career roadmap generation",
+      "Real-time voice-based AI interview system",
+      "Stack-specific interview questions",
+      "AI-powered response evaluation",
+      "Firebase Google Authentication",
+      "Redis caching",
+      "Nginx load balancing",
+      "Microservices architecture",
+      "Razorpay credit-based payments"
+    ],
+    "image": "/project-elevora.png",
+    "githubUrl": "https://github.com/RiteshBarapatre/Elevora"
+  }
+]
